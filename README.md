@@ -1,6 +1,6 @@
 # tilth-core
 
-# Public Archive of the recently deleted: https://github.com/jahala/tilth-core
+# Public Archive while https://github.com/jahala/tilth-core was gone.
 
 The parsing substrate under [tilth](https://github.com/jahala/tilth), as a
 library. It detects a file's language, parses it with tree-sitter into outline
